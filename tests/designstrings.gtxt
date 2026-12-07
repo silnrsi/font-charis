@@ -230,8 +230,11 @@ c/ModApos/LtnSmCAcute/ModApos c/RtSglQuotMrk/LtnSmCAcute/RtSglQuotMrk c/CombLftA
 /LtnSmOHorn a/LtnSmOHorn ä/LtnSmOHorn o/LtnSmOHorn ö/LtnSmDCaron a/LtnSmDCaron ä/LtnSmLCaron a/LtnSmLCaron ä/LtnSmTCaron a/LtnSmTCaron ä/LtnSmDCaron o/LtnSmDCaron ö/LtnSmLCaron o/LtnSmLCaron ö/LtnSmTCaron o/LtnSmTCaron ö
 /CySmO/CySmEl/CySmO/CySmDe/Space/CySmU/CySmEl/CySmEm/CySmO/Space/CySmKa/CySmUDiaer/CySmEl/CySmSha/CySmODiaer/Space/CySmTe/CySmU/CySmDe/CySmYeru/CySmEn/Space/CySmSha/CySmUDiaer/CySmDe/CySmYeru/CySmEr
 
-# Combining diacritics
-lo/CombLtnSmD o/CombNumSgn o/CombSharp o/CombFlat o/CombZigZagAbv óo/CombDblArchBlw o/CombDblArchAbv o/CombSeagullBlw o/CombSeagullAbv 
+# Combining Uni 17 & 18 diacritics
+lo/CombLftRtArrwAbv o/CombDoubledCaron l
+lo/CombVertLineMacron o/CombMacronVertLine o/CombMacronAcuteGrave o/CombVertLineAcute o/CombVertLineAcuteGrave o/CombVertLineGrave o/CombVertLineGraveAcute o/CombGraveVertLine o/CombAcuteVertLine l
+lo/CombDwnTackAbv o/CombLftTackAbv o/CombRtTackAbv o/CombMinusSgnAbv o/CombInvBridgeAbv o/CombSqrAbv o/CombSeagullAbv o/CombEqSgnAbv o/CombLftAngCenteredAbv o/CombUpArrwAbv o/CombDiaerRaisedLftDot o/CombDotRingBlw l 
+lo/CombGraveDot o/CombDotAcute o/CombCaronAcute o/CombVertLineDblAcute o/CombDblGraveBlw o/CombDblAcuteBlw o/CombDblCommaAbv l
 
 # Bridging diacritics
 l/CombDblInvBreve l/Space l/CombDblBreve l/Space l/CombDblCircum l/Space l/CombDblTilde l/Space l/CombDblMacron l/Space l/CombDblDiaer l/Space/LtnSmLCaron.Caron/CombDblInvBreve.high/LtnSmLCaron.Caron/Space/LtnSmLCaron.Caron/CombDblBreve.high/LtnSmLCaron.Caron/Space/LtnSmLCaron.Caron/CombDblCircum.high/LtnSmLCaron.Caron/Space/LtnSmLCaron.Caron/CombDblTilde.high/LtnSmLCaron.Caron/Space/LtnSmLCaron.Caron/CombDblMacron.high/LtnSmLCaron.Caron/Space/LtnSmLCaron.Caron/CombDblDiaer.high/LtnSmLCaron.Caron 
@@ -242,3 +245,4 @@ g/CombDblInvBreveBlw gg/CombDblBreveBlw gg/CombDblMacronBlw gg/CombDblRtArrwBlw 
 
 # Lambdas
 /LtnCapLambda/LtnCapLambdaStrk/GrSmLamda/LtnSmLambda/LtnSmLambdaStrk yaq/ModSmW íl/LtnSmLambda a/LtnSmLambdaStrk fuxl/LtnSmTurnedV k
+
