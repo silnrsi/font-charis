@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="CombDwnTackAbv" format="2">
   <unicode hex="1ADB"/>
-  <anchor x="-557" y="-500" name="L"/>
-  <anchor x="-557" y="-100" name="_L"/>
+  <anchor x="-557" y="1500" name="U"/>
+  <anchor x="-557" y="1100" name="_U"/>
   <outline>
-    <component base="CombDwnTackBlw"/>
+    <component base="CombDwnTackBlw" yOffset="1542"/>
   </outline>
   <lib>
     <dict>
