@@ -4,13 +4,13 @@
   <anchor x="-557" y="1500" name="U"/>
   <anchor x="-557" y="1100" name="_U"/>
   <outline>
-    <component base="CombGrave" xScale="1" xyScale="0.000239" yxScale="-0.000239" yScale="1" xOffset="-75"/>
+    <component base="CombGrave" xyScale="0.00024" yxScale="-0.00024" xOffset="-75"/>
     <component base="DotAbv" xOffset="-488"/>
   </outline>
   <lib>
     <dict>
       <key>public.markColor</key>
-      <string>0.99,0.62,0.11,1</string>
+      <string>0.97,1,0,1</string>
     </dict>
   </lib>
 </glyph>
