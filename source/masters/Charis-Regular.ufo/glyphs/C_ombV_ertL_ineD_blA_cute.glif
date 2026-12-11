@@ -4,8 +4,8 @@
   <anchor x="-557" y="1500" name="U"/>
   <anchor x="-557" y="1100" name="_U"/>
   <outline>
-    <component base="CombVertLineAbv"/>
-    <component base="DblAcuteAccent" xOffset="-915"/>
+    <component base="CombVertLineAcute" xOffset="-185"/>
+    <component base="CombAcute" xOffset="141"/>
   </outline>
   <lib>
     <dict>

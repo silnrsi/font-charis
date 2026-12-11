@@ -4,7 +4,8 @@
   <anchor x="-598" y="-500" name="L"/>
   <anchor x="-598" y="-100" name="_L"/>
   <outline>
-    <component base="CombGraveBlw"/>
+    <component base="CombGraveBlw" xOffset="-133"/>
+    <component base="CombGraveBlw" xOffset="257"/>
   </outline>
   <lib>
     <dict>
