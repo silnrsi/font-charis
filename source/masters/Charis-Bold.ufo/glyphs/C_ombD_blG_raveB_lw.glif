@@ -4,8 +4,34 @@
   <anchor x="-598" y="-500" name="L"/>
   <anchor x="-598" y="-100" name="_L"/>
   <outline>
-    <component base="CombGraveBlw" xOffset="-133"/>
-    <component base="CombGraveBlw" xOffset="257"/>
+    <contour>
+      <point x="-110" y="-499" type="line"/>
+      <point x="-299" y="-193" type="line" smooth="yes"/>
+      <point x="-335" y="-135"/>
+      <point x="-372" y="-102"/>
+      <point x="-442" y="-102" type="curve" smooth="yes"/>
+      <point x="-497" y="-102"/>
+      <point x="-550" y="-143"/>
+      <point x="-550" y="-201" type="curve" smooth="yes"/>
+      <point x="-550" y="-234"/>
+      <point x="-536" y="-267"/>
+      <point x="-513" y="-285" type="curve" smooth="yes"/>
+      <point x="-246" y="-499" type="line"/>
+    </contour>
+    <contour>
+      <point x="-501" y="-499" type="line"/>
+      <point x="-690" y="-193" type="line" smooth="yes"/>
+      <point x="-726" y="-135"/>
+      <point x="-763" y="-102"/>
+      <point x="-833" y="-102" type="curve" smooth="yes"/>
+      <point x="-888" y="-102"/>
+      <point x="-941" y="-143"/>
+      <point x="-941" y="-201" type="curve" smooth="yes"/>
+      <point x="-941" y="-234"/>
+      <point x="-927" y="-267"/>
+      <point x="-904" y="-285" type="curve" smooth="yes"/>
+      <point x="-637" y="-499" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>

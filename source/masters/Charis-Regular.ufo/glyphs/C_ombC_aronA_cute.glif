@@ -4,8 +4,29 @@
   <anchor x="-557" y="1500" name="U"/>
   <anchor x="-557" y="1100" name="_U"/>
   <outline>
-    <component base="CombCaron" xOffset="-213"/>
-    <component base="CombAcute" xOffset="167"/>
+    <contour>
+      <point x="-522" y="1128" type="line"/>
+      <point x="-413" y="1128" type="line"/>
+      <point x="-179" y="1348" type="line" smooth="yes"/>
+      <point x="-161" y="1365"/>
+      <point x="-149" y="1394"/>
+      <point x="-149" y="1425" type="curve" smooth="yes"/>
+      <point x="-149" y="1471"/>
+      <point x="-188" y="1510"/>
+      <point x="-246" y="1510" type="curve" smooth="yes"/>
+      <point x="-292" y="1510"/>
+      <point x="-327" y="1483"/>
+      <point x="-355" y="1432" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="-440" y="1475" type="line"/>
+      <point x="-563" y="1475" type="line"/>
+      <point x="-744" y="1272" type="line"/>
+      <point x="-927" y="1475" type="line"/>
+      <point x="-1050" y="1475" type="line"/>
+      <point x="-822" y="1128" type="line"/>
+      <point x="-668" y="1128" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>
