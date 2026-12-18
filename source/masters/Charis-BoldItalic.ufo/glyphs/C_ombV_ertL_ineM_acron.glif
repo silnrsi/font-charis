@@ -4,8 +4,14 @@
   <anchor x="-384" y="1470" name="U"/>
   <anchor x="-443" y="1100" name="_U"/>
   <outline>
-    <component base="CombVertLineAbv"/>
-    <component base="CombMacron"/>
+    <contour>
+      <point x="-69" y="1293" type="line"/>
+      <point x="-624" y="1293" type="line"/>
+      <point x="-587" y="1479" type="line"/>
+      <point x="-714" y="1479" type="line"/>
+      <point x="-782" y="1128" type="line"/>
+      <point x="-100" y="1128" type="line"/>
+    </contour>
   </outline>
   <lib>
     <dict>

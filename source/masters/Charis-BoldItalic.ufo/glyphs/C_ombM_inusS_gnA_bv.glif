@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="CombMinusSgnAbv" format="2">
   <unicode hex="1AE2"/>
-  <anchor x="-743" y="-350" name="L"/>
-  <anchor x="-687" y="-100" name="_L"/>
+  <anchor x="-384" y="1470" name="U"/>
+  <anchor x="-443" y="1100" name="_U"/>
   <outline>
-    <component base="CombMinusSgnBlw"/>
+    <component base="CombMinusSgnBlw" xOffset="306" yOffset="1504"/>
   </outline>
   <lib>
     <dict>

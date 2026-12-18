@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="CombEqSgnAbv" format="2">
   <unicode hex="1AE8"/>
-  <anchor x="-713" y="-500" name="L"/>
-  <anchor x="-637" y="-100" name="_L"/>
+  <anchor x="-324" y="1470" name="U"/>
+  <anchor x="-383" y="1100" name="_U"/>
   <outline>
-    <component base="CombEqSgnBlw"/>
+    <component base="CombEqSgnBlw" xOffset="351" yOffset="1678"/>
   </outline>
   <lib>
     <dict>

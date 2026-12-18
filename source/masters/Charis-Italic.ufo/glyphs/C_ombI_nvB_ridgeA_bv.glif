@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="CombInvBridgeAbv" format="2">
   <unicode hex="1AE3"/>
-  <anchor x="-713" y="-500" name="L"/>
-  <anchor x="-637" y="-100" name="_L"/>
+  <anchor x="-324" y="1470" name="U"/>
+  <anchor x="-383" y="1100" name="_U"/>
   <outline>
-    <component base="CombInvBridgeBlw"/>
+    <component base="CombInvBridgeBlw" xOffset="320" yOffset="1511"/>
   </outline>
   <lib>
     <dict>
